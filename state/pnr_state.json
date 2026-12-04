@@ -2,7 +2,7 @@
   "pnrs": {
     "mys-mas": {
       "chart_prepared": false,
-      "checked_at": "2026-12-02T15:18:34.484718+00:00",
+      "checked_at": "2026-12-04T02:39:57.374241+00:00",
       "confirmed": false,
       "current_statuses": [
         "RAC  18",
@@ -15,5 +15,5 @@
       "waiting_numbers": []
     }
   },
-  "updated_at": "2026-12-02T15:18:34.484881+00:00"
+  "updated_at": "2026-12-04T02:39:57.374418+00:00"
 }
