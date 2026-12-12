@@ -2,18 +2,18 @@
   "pnrs": {
     "mys-mas": {
       "chart_prepared": false,
-      "checked_at": "2026-12-11T17:20:08.601593+00:00",
+      "checked_at": "2026-12-12T16:13:48.762801+00:00",
       "confirmed": false,
       "current_statuses": [
-        "RAC  12",
-        "RAC  13"
+        "RAC  10",
+        "RAC  11"
       ],
       "pnr": "4955544247",
       "pnr_id": "mys-mas",
       "provider": "easemytrip",
-      "raw_summary": "Train 16022 KAVERI EXPRESS | Chart: Chart Not Prepared | Current: RAC  12, RAC  13",
+      "raw_summary": "Train 16022 KAVERI EXPRESS | Chart: Chart Not Prepared | Current: RAC  10, RAC  11",
       "waiting_numbers": []
     }
   },
-  "updated_at": "2026-12-11T17:20:08.601750+00:00"
+  "updated_at": "2026-12-12T16:13:49.162080+00:00"
 }
