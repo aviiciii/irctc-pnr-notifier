@@ -2,7 +2,7 @@
   "pnrs": {
     "mys-mas": {
       "chart_prepared": true,
-      "checked_at": "2026-12-19T07:10:53.277098+00:00",
+      "checked_at": "2026-12-20T07:20:21.098870+00:00",
       "confirmed": true,
       "current_statuses": [
         "CNF",
@@ -15,5 +15,5 @@
       "waiting_numbers": []
     }
   },
-  "updated_at": "2026-12-19T07:10:53.593617+00:00"
+  "updated_at": "2026-12-20T07:20:21.099046+00:00"
 }
